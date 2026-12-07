@@ -1,0 +1,8 @@
+{
+  "name": "Keystone 61 — Studio Piano & MIDI Workstation",
+  "description": "Playable C2 to C7 piano keyboard with 179 synthesized instruments, full per-note keyboard bindings, and Standard MIDI File (.mid) export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
