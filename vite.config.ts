@@ -6,8 +6,6 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/FREE-INSTRUMENT-STUDIO-KAI/',
-    
     plugins: [
       react(),
       tailwindcss(),
